@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover">
+<meta name="theme-color" content="#0b1020">
+<meta name="description" content="A tiny world built with love ❤️">
+
+<title>For Rithiiii ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&family=Cormorant+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="loader">
+<div class="loader-heart">❤️</div>
+<p>Building your surprise...</p>
+</div>
+
+<div id="bg">
+<div id="stars"></div>
+<div id="moon"></div>
+<div id="particles"></div>
+<div id="cursorGlow"></div>
+</div>
+
+<audio id="bgMusic" loop>
+<source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8d547d7b0.mp3?filename=romantic-piano-ambient-110624.mp3" type="audio/mpeg">
+</audio>
+
+<section id="hero" class="page active">
+
+<div class="glass hero-card" data-aos="zoom-in">
+
+<p class="small">A little surprise for...</p>
+
+<h1>Rithiiii ❤️</h1>
+
+<p>
+Before you continue...
+just know that every click
+takes you deeper into my heart.
+</p>
+
+<button id="startBtn">
+Open My Heart
+<i class="fa-solid fa-heart"></i>
+</button>
+
+</div>
+
+</section>
+
+<section id="envelopePage" class="page">
+
+<div class="glass">
+
+<h2>I wrote something...</h2>
+
+<div id="envelope">
+
+<div class="back"></div>
+
+<div class="letterPeek">💌</div>
+
+<div class="front"></div>
+
+<div class="flap"></div>
+
+<div class="seal">❤️</div>
+
+</div>
+
+<p>Tap the envelope</p>
+
+</div>
+
+</section>
+
+<section id="letterPage" class="page">
+
+<div class="letter">
+
+<h2>Dear Rithiiii ❤️</h2>
+
+<div id="typedText">
+
+<p>Yesterday wasn't my best day.</p>
+
+<p>I know I became quiet.</p>
+
+<p>Maybe too quiet.</p>
+
+<p>But I never stopped caring.</p>
+
+<p>Never stopped choosing you.</p>
+
+<p>Never stopped loving you.</p>
+
+<p class="highlight">
+Even when I couldn't find words...
+my heart still whispered your name.
+</p>
+
+</div>
+
+<button id="continueBtn">
+Continue ❤️
+</button>
+
+</div>
+
+</section>
+
+<section id="rainPage" class="page">
+
+<canvas id="rainCanvas"></canvas>
+
+<div class="glass rainCard">
+
+<h2>Sometimes...</h2>
+
+<p>
+Rain reminds me that even the darkest skies eventually clear.
+</p>
+
+<button id="sunriseBtn">
+Watch The Sunrise 🌅
+</button>
+
+</div>
+
+</section>
+
+<section id="sunrisePage" class="page">
+
+<div class="sun"></div>
+
+<div class="glass">
+
+<h1>
+Every sunrise
+is another chance.
+</h1>
+
+<p>
+Can we start again?
+</p>
+
+<button id="memoryBtn">
+Yes ❤️
+</button>
+
+</div>
+
+</section>
+
+<section id="memoryPage" class="page">
+
+<h2>Little Memories ❤️</h2>
+
+<div class="memoryGrid">
+
+<div class="memory">
+<span>😊</span>
+<h3>Your Smile</h3>
+</div>
+
+<div class="memory">
+<span>💬</span>
+<h3>Your Messages</h3>
+</div>
+
+<div class="memory">
+<span>🌍</span>
+<h3>My Favourite Place</h3>
+</div>
+
+<div class="memory">
+<span>❤️</span>
+<h3>You</h3>
+</div>
+
+</div>
+
+<button id="promiseBtn">
+One More Thing
+</button>
+
+</section>
+
+<section id="promisePage" class="page">
+
+<div class="glass promise">
+
+<h2>My Promise</h2>
+
+<ul>
+
+<li>I will listen more.</li>
+
+<li>I will understand more.</li>
+
+<li>I will communicate better.</li>
+
+<li>I will never stop trying.</li>
+
+<li>I will choose you every day.</li>
+
+</ul>
+
+<button id="endBtn">
+Forever ❤️
+</button>
+
+</div>
+
+</section>
+
+<section id="endPage" class="page">
+
+<div id="fireflies"></div>
+
+<div class="glass endCard">
+
+<h1>I Love You ❤️</h1>
+
+<h2 id="secretName">
+Rithiiii
+</h2>
+
+<p>
+Thank you for existing.
+
+Thank you for every smile.
+
+Thank you for being my favourite person.
+</p>
+
+</div>
+
+</section>
+
+<section id="secretPage" class="page">
+
+<div class="glass">
+
+<h2>🎁 Secret</h2>
+
+<p>
+
+If you found this...
+
+then you really explored every corner of my little world.
+
+</p>
+
+<h1>
+Forever Yours ❤️
+</h1>
+
+<p>
+
+— Rhushi
+
+</p>
+
+</div>
+
+</section>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
