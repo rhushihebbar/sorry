@@ -1,283 +1,2218 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover">
-<meta name="theme-color" content="#0b1020">
-<meta name="description" content="A tiny world built with love ❤️">
 
-<title>For Rithiiii ❤️</title>
+    <meta charset="UTF-8">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&family=Cormorant+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
+    <meta name="theme-color"
+        content="#0b1020">
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <meta name="description"
+        content="A little world built with love ❤️">
 
-<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <meta name="author"
+        content="Rhushi Hebbar">
 
-<link rel="stylesheet" href="style.css">
+    <meta name="color-scheme"
+        content="dark">
+
+    <title>For Rithiiii ❤️</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&family=Cormorant+Garamond:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- AOS Animation -->
+
+    <link rel="stylesheet"
+        href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+    <!-- Main CSS -->
+
+    <link rel="stylesheet"
+        href="style.css">
+
 </head>
 
 <body>
 
+<!--=========================================================
+                        LOADER
+==========================================================-->
+
 <div id="loader">
-<div class="loader-heart">❤️</div>
-<p>Building your surprise...</p>
+
+    <div class="loaderBackground"></div>
+
+    <div class="loaderGlow"></div>
+
+    <div class="loader-heart">
+
+        ❤️
+
+    </div>
+
+    <h2>
+
+        Building Something Special...
+
+    </h2>
+
+    <p>
+
+        Every heartbeat...
+        every memory...
+        every smile...
+
+    </p>
+
+    <div class="loaderBar">
+
+        <span></span>
+
+    </div>
+
+    <div class="loaderParticles">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
 </div>
+
+<!--=========================================================
+                GLOBAL BACKGROUND
+==========================================================-->
 
 <div id="bg">
-<div id="stars"></div>
-<div id="moon"></div>
-<div id="particles"></div>
-<div id="cursorGlow"></div>
+
+    <!-- Animated Stars -->
+
+    <div id="stars"></div>
+
+    <!-- Shooting Stars -->
+
+    <div id="shootingStars">
+
+        <span class="shootingStar s1"></span>
+        <span class="shootingStar s2"></span>
+        <span class="shootingStar s3"></span>
+
+    </div>
+
+    <!-- Aurora -->
+
+    <div id="aurora">
+
+        <span class="auroraLayer a1"></span>
+        <span class="auroraLayer a2"></span>
+        <span class="auroraLayer a3"></span>
+
+    </div>
+
+    <!-- Moon -->
+
+    <div id="moon">
+
+        <div class="moonGlow"></div>
+
+        <div class="moonSurface"></div>
+
+    </div>
+
+    <!-- Floating Particles -->
+
+    <div id="particles">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+    <!-- Cursor Glow -->
+
+    <div id="cursorGlow"></div>
+
 </div>
 
+<!--=========================================================
+                    BACKGROUND MUSIC
+==========================================================-->
+
 <audio id="bgMusic" loop>
-<source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8d547d7b0.mp3?filename=romantic-piano-ambient-110624.mp3" type="audio/mpeg">
+<source src="music.mp3">
 </audio>
+
+    <source
+        src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8d547d7b0.mp3?filename=romantic-piano-ambient-110624.mp3"
+        type="audio/mpeg">
+
+</audio>
+<!--=========================================================
+                        HERO
+==========================================================-->
 
 <section id="hero" class="page active">
 
-<div class="glass hero-card" data-aos="zoom-in">
+    <!-- Ambient Effects -->
 
-<p class="small">A little surprise for...</p>
+    <div class="heroGlow glow1"></div>
+    <div class="heroGlow glow2"></div>
 
-<h1>Rithiiii ❤️</h1>
+    <div class="floatingHeart heart1">❤️</div>
+    <div class="floatingHeart heart2">💕</div>
+    <div class="floatingHeart heart3">💖</div>
+    <div class="floatingHeart heart4">✨</div>
+    <div class="floatingHeart heart5">🤍</div>
 
-<p>
-Before you continue...
-just know that every click
-takes you deeper into my heart.
-</p>
+    <div class="heroParticles">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
 
-<button id="startBtn">
-Open My Heart
-<i class="fa-solid fa-heart"></i>
-</button>
+    <!-- Main Card -->
 
-</div>
+    <div class="glass hero-card"
+         data-aos="zoom-in"
+         data-aos-duration="1400">
+
+        <div class="heroBadge">
+
+            ❤️ Made Especially For You ❤️
+
+        </div>
+
+        <h1 class="heroTitle">
+
+            Hey,
+
+            <span>
+
+                Rithiiii ❤️
+
+            </span>
+
+        </h1>
+
+        <p class="heroSubtitle">
+
+            Before anything begins...
+
+            <br><br>
+
+            I just want you to know
+
+            that this isn't just a website.
+
+            <br><br>
+
+            Every little animation,
+
+            every color,
+
+            every line of code,
+
+            every tiny detail...
+
+            was made while thinking about you.
+
+            <br><br>
+
+            Maybe it's not perfect.
+
+            Maybe I'm not perfect.
+
+            But every part of this
+
+            comes straight from my heart.
+
+        </p>
+
+        <div class="heroQuote">
+
+            <i class="fa-solid fa-heart"></i>
+
+            <span>
+
+                "Some feelings are easier to code than to say."
+
+            </span>
+
+        </div>
+
+        <button id="startBtn">
+
+            <span>
+
+                Open My Heart
+
+            </span>
+
+            <i class="fa-solid fa-heart"></i>
+
+        </button>
+
+        <div class="heroScroll">
+
+            <div class="mouse">
+
+                <span></span>
+
+            </div>
+
+            <p>
+
+                Scroll Into My World
+
+            </p>
+
+        </div>
+
+    </div>
 
 </section>
+<!--=========================================================
+                    ENVELOPE
+==========================================================-->
 
 <section id="envelopePage" class="page">
 
-<div class="glass">
+    <!-- Background Effects -->
 
-<h2>I wrote something...</h2>
+    <div class="envelopeGlow"></div>
 
-<div id="envelope">
+    <div class="floatingHeart envHeart1">❤️</div>
+    <div class="floatingHeart envHeart2">💖</div>
+    <div class="floatingHeart envHeart3">✨</div>
 
-<div class="back"></div>
+    <div class="sparkles">
 
-<div class="letterPeek">💌</div>
+        <span>✨</span>
+        <span>💖</span>
+        <span>✨</span>
+        <span>🤍</span>
+        <span>✨</span>
 
-<div class="front"></div>
+    </div>
 
-<div class="flap"></div>
+    <!-- Card -->
 
-<div class="seal">❤️</div>
+    <div class="glass envelopeCard"
+         data-aos="zoom-in"
+         data-aos-duration="1200">
 
-</div>
+        <div class="sectionBadge">
 
-<p>Tap the envelope</p>
+            💌 A Letter For You 💌
 
-</div>
+        </div>
+
+        <h2>
+
+            Before We Continue...
+
+        </h2>
+
+        <p class="subtitle">
+
+            I wanted to tell you something.
+
+            <br><br>
+
+            Not through a normal message.
+
+            <br>
+
+            But through something
+
+            made especially for you.
+
+        </p>
+
+        <!-- Envelope -->
+
+        <div id="envelope">
+
+            <!-- Glow -->
+
+            <div class="envelopeInnerGlow"></div>
+
+            <!-- Back -->
+
+            <div class="back"></div>
+
+            <!-- Letter -->
+
+            <div class="letterPeek">
+
+                <div class="paper">
+
+                    <div class="paperIcon">
+
+                        ❤️
+
+                    </div>
+
+                    <span>
+
+                        Dear Rithiiii...
+
+                    </span>
+
+                </div>
+
+            </div>
+
+            <!-- Front -->
+
+            <div class="front"></div>
+
+            <!-- Flap -->
+
+            <div class="flap"></div>
+
+            <!-- Wax Seal -->
+
+            <div class="seal">
+
+                ❤️
+
+            </div>
+
+        </div>
+
+        <div class="tapHint">
+
+            <i class="fa-solid fa-hand-pointer"></i>
+
+            <span>
+
+                Tap the envelope to open it
+
+            </span>
+
+        </div>
+
+        <p class="smallNote">
+
+            Sometimes...
+
+            the hardest words
+
+            are hidden
+
+            inside a letter.
+
+        </p>
+
+    </div>
 
 </section>
+<!--=========================================================
+                        LETTER
+==========================================================-->
 
 <section id="letterPage" class="page">
 
-<div class="letter">
+    <!-- Decorative Background -->
 
-<h2>Dear Rithiiii ❤️</h2>
+    <div class="letterBackground">
 
-<div id="typedText">
+        <div class="paperTexture"></div>
 
-<p>Yesterday wasn't my best day.</p>
+        <div class="letterGlow"></div>
 
-<p>I know I became quiet.</p>
+        <div class="floatingRose rose1">🌹</div>
+        <div class="floatingRose rose2">🌸</div>
+        <div class="floatingRose rose3">✨</div>
 
-<p>Maybe too quiet.</p>
+    </div>
 
-<p>But I never stopped caring.</p>
+    <!-- Letter -->
 
-<p>Never stopped choosing you.</p>
+    <div class="glass letter"
+         data-aos="fade-up"
+         data-aos-duration="1200">
 
-<p>Never stopped loving you.</p>
+        <!-- Header -->
 
-<p class="highlight">
-Even when I couldn't find words...
-my heart still whispered your name.
-</p>
+        <div class="letterHeader">
 
-</div>
+            <span class="letterBadge">
 
-<button id="continueBtn">
-Continue ❤️
-</button>
+                ❤️ From My Heart ❤️
 
-</div>
+            </span>
+
+            <h2>
+
+                Dear Rithiiii,
+
+            </h2>
+
+            <div class="letterLine"></div>
+
+        </div>
+
+        <!-- Letter Content -->
+
+        <div id="typedText">
+
+            <p>
+
+                I don't really know
+                where to begin...
+
+            </p>
+
+            <p>
+
+                Maybe with an apology.
+
+            </p>
+
+            <p>
+
+                Or maybe with the truth.
+
+            </p>
+
+            <p>
+
+                Yesterday wasn't one of my best days.
+
+            </p>
+
+            <p>
+
+                My mind felt heavy.
+
+                My heart felt tired.
+
+                And somehow...
+
+                even typing a simple message
+
+                felt difficult.
+
+            </p>
+
+            <p>
+
+                It wasn't because
+
+                I didn't want to talk to you.
+
+            </p>
+
+            <p>
+
+                It wasn't because
+
+                I cared any less.
+
+            </p>
+
+            <p>
+
+                It wasn't because
+
+                you did something wrong.
+
+            </p>
+
+            <p>
+
+                Sometimes...
+
+                life gets loud inside my head,
+
+                and I don't know
+
+                how to explain
+
+                what's happening.
+
+            </p>
+
+            <p>
+
+                Instead of saying
+
+                "I'm not okay..."
+
+                I stayed silent.
+
+            </p>
+
+            <p>
+
+                Looking back...
+
+                I realize
+
+                my silence
+
+                probably hurt you.
+
+            </p>
+
+            <p>
+
+                And honestly...
+
+                that's the last thing
+
+                I ever wanted.
+
+            </p>
+
+            <p>
+
+                I'm really sorry.
+
+            </p>
+
+            <blockquote class="loveQuote">
+
+                "Silence never meant
+                I loved you less.
+
+                It only meant
+                I was fighting battles
+
+                I didn't know
+
+                how to explain."
+
+            </blockquote>
+
+            <p>
+
+                Thank you
+
+                for always trying
+
+                to understand me.
+
+            </p>
+
+            <p>
+
+                Thank you
+
+                for staying.
+
+            </p>
+
+            <p>
+
+                Thank you
+
+                for caring.
+
+            </p>
+
+            <p>
+
+                Thank you
+
+                for being patient
+
+                with someone
+
+                who is still learning
+
+                how to express
+
+                everything inside his heart.
+
+            </p>
+
+            <p>
+
+                I know
+
+                words alone
+
+                aren't enough.
+
+            </p>
+
+            <p>
+
+                So I'll prove them
+
+                through my actions.
+
+            </p>
+
+            <p>
+
+                I'll communicate better.
+
+            </p>
+
+            <p>
+
+                I'll tell you
+
+                when something is wrong.
+
+            </p>
+
+            <p>
+
+                I'll never let silence
+
+                make you question
+
+                how much
+
+                you mean to me.
+
+            </p>
+
+            <div class="letterPromise">
+
+                ❤️
+
+                Because you deserve
+
+                honesty,
+
+                effort,
+
+                communication,
+
+                and love.
+
+                ❤️
+
+            </div>
+
+            <blockquote class="finalQuote">
+
+                "Even if I struggle
+
+                to find the right words...
+
+                my heart
+
+                will always
+
+                find its way
+
+                back to you."
+
+            </blockquote>
+
+        </div>
+
+        <!-- Footer -->
+
+        <div class="letterFooter">
+
+            <div class="signature">
+
+                <span>
+
+                    Forever Yours,
+
+                </span>
+
+                <h3>
+
+                    Rhushi ❤️
+
+                </h3>
+
+            </div>
+
+        </div>
+
+        <button id="continueBtn">
+
+            Continue Our Story
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </button>
+
+    </div>
 
 </section>
+<!--=========================================================
+                        RAIN PAGE
+==========================================================-->
 
 <section id="rainPage" class="page">
 
-<canvas id="rainCanvas"></canvas>
+    <!-- Rain Canvas -->
 
-<div class="glass rainCard">
+    <canvas id="rainCanvas"></canvas>
 
-<h2>Sometimes...</h2>
+    <!-- Cinematic Layers -->
 
-<p>
-Rain reminds me that even the darkest skies eventually clear.
-</p>
+    <div class="mist"></div>
 
-<button id="sunriseBtn">
-Watch The Sunrise 🌅
-</button>
+    <div class="rainGlow"></div>
 
-</div>
+    <div class="lightning"></div>
+
+    <div class="rainOverlay"></div>
+
+    <!-- Floating Rain Drops -->
+
+    <div class="floatingDrop drop1"></div>
+    <div class="floatingDrop drop2"></div>
+    <div class="floatingDrop drop3"></div>
+    <div class="floatingDrop drop4"></div>
+    <div class="floatingDrop drop5"></div>
+
+    <!-- Background Hearts -->
+
+    <div class="rainHeart heart1">❤️</div>
+    <div class="rainHeart heart2">🤍</div>
+
+    <!-- Main Card -->
+
+    <div class="glass rainCard"
+         data-aos="fade-up"
+         data-aos-duration="1200">
+
+        <span class="sectionBadge">
+
+            🌧️ Storms Don't Last Forever 🌧️
+
+        </span>
+
+        <h2>
+
+            Some Days Feel Heavy...
+
+        </h2>
+
+        <p>
+
+            Have you ever noticed...
+
+            how the sky becomes
+
+            its darkest
+
+            right before
+
+            it starts raining?
+
+        </p>
+
+        <p>
+
+            That's exactly
+
+            how my heart felt.
+
+        </p>
+
+        <p>
+
+            Everything became
+
+            too loud,
+
+            too confusing,
+
+            and too difficult
+
+            to explain.
+
+        </p>
+
+        <p>
+
+            I wanted to talk.
+
+        </p>
+
+        <p>
+
+            I wanted to tell you
+
+            everything.
+
+        </p>
+
+        <p>
+
+            But somehow...
+
+            I couldn't find
+
+            the right words.
+
+        </p>
+
+        <blockquote class="loveQuote">
+
+            "Silence was never
+
+            the absence of love.
+
+            It was simply
+
+            a heart
+
+            trying to survive
+
+            a difficult day."
+
+        </blockquote>
+
+        <p>
+
+            Looking back...
+
+            I know
+
+            I should've said something.
+
+        </p>
+
+        <p>
+
+            Even a simple
+
+            "I'm not okay."
+
+        </p>
+
+        <p>
+
+            Because you deserve
+
+            honesty,
+
+            not confusion.
+
+        </p>
+
+        <p>
+
+            You deserve
+
+            communication,
+
+            not silence.
+
+        </p>
+
+        <div class="rainQuote">
+
+            ❤️
+
+            Every storm
+
+            eventually ends.
+
+            Every cloud
+
+            eventually moves.
+
+            Every heart
+
+            eventually heals.
+
+            ❤️
+
+        </div>
+
+        <button id="sunriseBtn">
+
+            Watch The Sunrise
+
+            🌅
+
+        </button>
+
+    </div>
 
 </section>
+<!--=========================================================
+                    SUNRISE PAGE
+==========================================================-->
 
 <section id="sunrisePage" class="page">
 
-<div class="sun"></div>
+    <!-- Background -->
 
-<div class="glass">
+    <div class="skyGradient"></div>
 
-<h1>
-Every sunrise
-is another chance.
-</h1>
+    <div class="sunGlow"></div>
 
-<p>
-Can we start again?
-</p>
+    <!-- Animated Clouds -->
 
-<button id="memoryBtn">
-Yes ❤️
-</button>
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+    <div class="cloud cloud3"></div>
 
-</div>
+    <!-- Flying Birds -->
+
+    <div class="bird bird1">🕊️</div>
+    <div class="bird bird2">🕊️</div>
+    <div class="bird bird3">🕊️</div>
+
+    <!-- Sun -->
+
+    <div class="sun">
+
+        <div class="sunCore"></div>
+
+    </div>
+
+    <!-- Mountains -->
+
+    <div class="mountains"></div>
+
+    <!-- Sun Rays -->
+
+    <div class="sunRays"></div>
+
+    <!-- Floating Particles -->
+
+    <div class="sunParticles">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+    <!-- Content -->
+
+    <div class="glass sunriseCard"
+         data-aos="zoom-in"
+         data-aos-duration="1200">
+
+        <span class="sectionBadge">
+
+            🌅 A New Beginning 🌅
+
+        </span>
+
+        <div class="sunriseIcon">
+
+            ☀️
+
+        </div>
+
+        <h1>
+
+            Every Sunrise
+
+            Brings Hope
+
+        </h1>
+
+        <p>
+
+            No matter
+
+            how dark
+
+            the night becomes...
+
+        </p>
+
+        <p>
+
+            Morning
+
+            always finds
+
+            its way back.
+
+        </p>
+
+        <p>
+
+            Yesterday
+
+            may not have been
+
+            perfect.
+
+        </p>
+
+        <p>
+
+            I made mistakes.
+
+        </p>
+
+        <p>
+
+            I stayed quiet
+
+            when I should've spoken.
+
+        </p>
+
+        <p>
+
+            But today...
+
+        </p>
+
+        <div class="promiseList">
+
+            <div class="promiseLine">
+
+                ❤️ I choose honesty.
+
+            </div>
+
+            <div class="promiseLine">
+
+                🌸 I choose communication.
+
+            </div>
+
+            <div class="promiseLine">
+
+                🤍 I choose patience.
+
+            </div>
+
+            <div class="promiseLine">
+
+                ✨ I choose understanding.
+
+            </div>
+
+        </div>
+
+        <blockquote class="loveQuote">
+
+            "Every sunrise
+
+            reminds me
+
+            that every day
+
+            is another chance
+
+            to love you
+
+            even better
+
+            than yesterday."
+
+        </blockquote>
+
+        <h2 class="highlight">
+
+            And if I have
+
+            to make
+
+            one choice
+
+            every single day...
+
+        </h2>
+
+        <h1 class="chooseYou">
+
+            I'll Always
+
+            Choose You.
+
+            ❤️
+
+        </h1>
+
+        <button id="memoryBtn">
+
+            Continue Our Journey
+
+            ❤️
+
+        </button>
+
+    </div>
 
 </section>
+<!--=========================================================
+                        MEMORIES
+==========================================================-->
 
 <section id="memoryPage" class="page">
 
-<h2>Little Memories ❤️</h2>
+    <!-- Background -->
 
-<div class="memoryGrid">
+    <div class="memoryGlow"></div>
 
-<div class="memory">
-<span>😊</span>
-<h3>Your Smile</h3>
-</div>
+    <div class="memoryParticles">
 
-<div class="memory">
-<span>💬</span>
-<h3>Your Messages</h3>
-</div>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
 
-<div class="memory">
-<span>🌍</span>
-<h3>My Favourite Place</h3>
-</div>
+    </div>
 
-<div class="memory">
-<span>❤️</span>
-<h3>You</h3>
-</div>
+    <div class="glass memorySection"
+         data-aos="fade-up"
+         data-aos-duration="1200">
 
-</div>
+        <span class="sectionBadge">
 
-<button id="promiseBtn">
-One More Thing
-</button>
+            ❤️ Our Beautiful Memories ❤️
+
+        </span>
+
+        <h2>
+
+            The Little Things
+
+            I Love About You
+
+        </h2>
+
+        <p class="memoryIntro">
+
+            Love isn't always found
+
+            in grand gestures.
+
+            <br><br>
+
+            Sometimes it's hidden
+
+            inside tiny moments,
+
+            random conversations,
+
+            unexpected smiles,
+
+            and the comfort
+
+            of knowing
+
+            someone truly cares.
+
+        </p>
+
+        <!-- Memory Cards -->
+
+        <div class="memoryGrid">
+
+            <!-- Card 1 -->
+
+            <div class="memory"
+                 data-aos="fade-up"
+                 data-aos-delay="100">
+
+                <div class="memoryIcon">
+
+                    😊
+
+                </div>
+
+                <h3>
+
+                    Your Smile
+
+                </h3>
+
+                <p>
+
+                    Somehow your smile
+
+                    has the magical ability
+
+                    to brighten
+
+                    even my darkest day.
+
+                </p>
+
+            </div>
+
+            <!-- Card 2 -->
+
+            <div class="memory"
+                 data-aos="fade-up"
+                 data-aos-delay="200">
+
+                <div class="memoryIcon">
+
+                    💬
+
+                </div>
+
+                <h3>
+
+                    Your Messages
+
+                </h3>
+
+                <p>
+
+                    Even a simple
+
+                    "Hi"
+
+                    from you
+
+                    instantly makes
+
+                    everything better.
+
+                </p>
+
+            </div>
+
+            <!-- Card 3 -->
+
+            <div class="memory"
+                 data-aos="fade-up"
+                 data-aos-delay="300">
+
+                <div class="memoryIcon">
+
+                    😂
+
+                </div>
+
+                <h3>
+
+                    Your Laugh
+
+                </h3>
+
+                <p>
+
+                    It's one of
+
+                    my favorite sounds.
+
+                    I could listen to it
+
+                    forever.
+
+                </p>
+
+            </div>
+
+            <!-- Card 4 -->
+
+            <div class="memory"
+                 data-aos="fade-up"
+                 data-aos-delay="400">
+
+                <div class="memoryIcon">
+
+                    🌸
+
+                </div>
+
+                <h3>
+
+                    Your Kindness
+
+                </h3>
+
+                <p>
+
+                    Thank you
+
+                    for always trying
+
+                    to understand me,
+
+                    even when
+
+                    I struggled
+
+                    to understand myself.
+
+                </p>
+
+            </div>
+
+            <!-- Card 5 -->
+
+            <div class="memory"
+                 data-aos="fade-up"
+                 data-aos-delay="500">
+
+                <div class="memoryIcon">
+
+                    ✨
+
+                </div>
+
+                <h3>
+
+                    Your Presence
+
+                </h3>
+
+                <p>
+
+                    Everything
+
+                    somehow feels
+
+                    calmer,
+
+                    brighter,
+
+                    and safer
+
+                    whenever
+
+                    you're around.
+
+                </p>
+
+            </div>
+
+            <!-- Card 6 -->
+
+            <div class="memory"
+                 data-aos="fade-up"
+                 data-aos-delay="600">
+
+                <div class="memoryIcon">
+
+                    ❤️
+
+                </div>
+
+                <h3>
+
+                    You
+
+                </h3>
+
+                <p>
+
+                    Out of all
+
+                    the beautiful things
+
+                    life has given me,
+
+                    meeting you
+
+                    is my favorite.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Quote -->
+
+        <blockquote class="loveQuote">
+
+            "Some memories
+
+            don't need photographs.
+
+            They're permanently saved
+
+            inside the heart."
+
+        </blockquote>
+
+        <!-- Footer -->
+
+        <div class="memoryFooter">
+
+            <p class="highlight">
+
+                Every memory
+
+                with you
+
+                becomes
+
+                my favorite memory.
+
+                ❤️
+
+            </p>
+
+        </div>
+
+        <button id="promiseBtn">
+
+            One More Thing...
+
+            ❤️
+
+        </button>
+
+    </div>
 
 </section>
+<!--=========================================================
+                        PROMISE
+==========================================================-->
 
 <section id="promisePage" class="page">
 
-<div class="glass promise">
+    <!-- Background Effects -->
 
-<h2>My Promise</h2>
+    <div class="promiseGlow"></div>
 
-<ul>
+    <div class="promiseParticles">
 
-<li>I will listen more.</li>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
 
-<li>I will understand more.</li>
+    </div>
 
-<li>I will communicate better.</li>
+    <div class="glass promise"
+         data-aos="fade-up"
+         data-aos-duration="1200">
 
-<li>I will never stop trying.</li>
+        <span class="sectionBadge">
 
-<li>I will choose you every day.</li>
+            🤍 My Forever Promise 🤍
 
-</ul>
+        </span>
 
-<button id="endBtn">
-Forever ❤️
-</button>
+        <h2>
 
-</div>
+            If You Give Me One More Chance...
+
+        </h2>
+
+        <p class="promiseIntro">
+
+            I know...
+
+            apologies alone
+
+            don't fix everything.
+
+            <br><br>
+
+            But I hope
+
+            my actions,
+
+            every day,
+
+            slowly prove
+
+            every promise below.
+
+        </p>
+
+        <!-- Timeline -->
+
+        <div class="promiseTimeline">
+
+            <div class="promiseItem">
+
+                <div class="promiseDot">
+
+                    ❤️
+
+                </div>
+
+                <div class="promiseContent">
+
+                    <h3>
+
+                        Better Communication
+
+                    </h3>
+
+                    <p>
+
+                        I promise
+
+                        I'll never let silence
+
+                        become an answer
+
+                        when you deserve
+
+                        honesty.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="promiseItem">
+
+                <div class="promiseDot">
+
+                    🌸
+
+                </div>
+
+                <div class="promiseContent">
+
+                    <h3>
+
+                        Better Listening
+
+                    </h3>
+
+                    <p>
+
+                        I'll always try
+
+                        to understand
+
+                        your feelings
+
+                        before reacting.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="promiseItem">
+
+                <div class="promiseDot">
+
+                    🤍
+
+                </div>
+
+                <div class="promiseContent">
+
+                    <h3>
+
+                        More Patience
+
+                    </h3>
+
+                    <p>
+
+                        I'll never let
+
+                        difficult moments
+
+                        make you feel
+
+                        unwanted
+
+                        or unloved.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="promiseItem">
+
+                <div class="promiseDot">
+
+                    🌎
+
+                </div>
+
+                <div class="promiseContent">
+
+                    <h3>
+
+                        By Your Side
+
+                    </h3>
+
+                    <p>
+
+                        Whether
+
+                        life is beautiful
+
+                        or difficult...
+
+                        I'll choose
+
+                        to stand beside you.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="promiseItem">
+
+                <div class="promiseDot">
+
+                    ✨
+
+                </div>
+
+                <div class="promiseContent">
+
+                    <h3>
+
+                        Growth
+
+                    </h3>
+
+                    <p>
+
+                        I'll keep
+
+                        becoming
+
+                        a better version
+
+                        of myself
+
+                        for us.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="promiseItem">
+
+                <div class="promiseDot">
+
+                    🌹
+
+                </div>
+
+                <div class="promiseContent">
+
+                    <h3>
+
+                        More Smiles
+
+                    </h3>
+
+                    <p>
+
+                        I'll always try
+
+                        to be
+
+                        one more reason
+
+                        you smile.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="promiseItem">
+
+                <div class="promiseDot">
+
+                    💖
+
+                </div>
+
+                <div class="promiseContent">
+
+                    <h3>
+
+                        Appreciation
+
+                    </h3>
+
+                    <p>
+
+                        I'll never stop
+
+                        appreciating
+
+                        the amazing person
+
+                        you are.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="promiseItem final">
+
+                <div class="promiseDot">
+
+                    💍
+
+                </div>
+
+                <div class="promiseContent">
+
+                    <h3>
+
+                        Always Choose You
+
+                    </h3>
+
+                    <p>
+
+                        If tomorrow
+
+                        gives me another chance...
+
+                        another beginning...
+
+                        another choice...
+
+                        I'll still choose
+
+                        you.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <blockquote class="loveQuote">
+
+            "Real love isn't
+
+            about never making mistakes.
+
+            It's about choosing
+
+            each other,
+
+            even after them."
+
+        </blockquote>
+
+        <div class="promiseFooter">
+
+            <p class="highlight">
+
+                Thank you
+
+                for believing in me,
+
+                even on the days
+
+                when I struggled
+
+                to believe
+
+                in myself.
+
+                ❤️
+
+            </p>
+
+        </div>
+
+        <button id="wishBtn">
+
+            One Last Surprise
+
+            ✨
+
+        </button>
+
+    </div>
 
 </section>
+<!--=========================================================
+                        WISH PAGE
+==========================================================-->
+
+<section id="wishPage" class="page">
+
+    <div class="wishGlow"></div>
+
+    <div class="wishParticles">
+        <span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+    </div>
+
+    <div class="glass wishCard"
+         data-aos="zoom-in"
+         data-aos-duration="1200">
+
+        <span class="sectionBadge">
+
+            ⭐ One Last Wish ⭐
+
+        </span>
+
+        <h2>
+
+            Before We Reach The End...
+
+        </h2>
+
+        <p>
+
+            Close your eyes for a moment.
+
+        </p>
+
+        <p>
+
+            Take one deep breath.
+
+        </p>
+
+        <p>
+
+            Think about something
+
+            that truly makes you smile.
+
+        </p>
+
+        <p>
+
+            Now...
+
+            make one beautiful wish.
+
+        </p>
+
+        <button id="endBtn" class="wishStar">
+
+            ⭐
+
+        </button>
+
+        <p class="wishHint">
+
+            Sometimes wishes
+            come true
+
+            when they're made
+            with love.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!--=========================================================
+                        ENDING
+==========================================================-->
 
 <section id="endPage" class="page">
 
-<div id="fireflies"></div>
+    <div id="fireflies"></div>
 
-<div class="glass endCard">
+    <div class="aurora"></div>
 
-<h1>I Love You ❤️</h1>
+    <div class="floatingHeart endHeart1">❤️</div>
+    <div class="floatingHeart endHeart2">💕</div>
+    <div class="floatingHeart endHeart3">💖</div>
+    <div class="floatingHeart endHeart4">✨</div>
 
-<h2 id="secretName">
-Rithiiii
-</h2>
+    <div class="glass endCard"
+         data-aos="zoom-in"
+         data-aos-duration="1500">
 
-<p>
-Thank you for existing.
+        <span class="sectionBadge">
 
-Thank you for every smile.
+            ❤️ Thank You ❤️
 
-Thank you for being my favourite person.
-</p>
+        </span>
 
-</div>
+        <h1>
+
+            I Love You
+
+        </h1>
+
+        <h2 id="secretName">
+
+            Rithiiii ❤️
+
+        </h2>
+
+        <p>
+
+            You're my favorite notification.
+
+        </p>
+
+        <p>
+
+            My safest place.
+
+        </p>
+
+        <p>
+
+            My biggest smile.
+
+        </p>
+
+        <p>
+
+            My happiest coincidence.
+
+        </p>
+
+        <p>
+
+            Thank you
+
+            for being patient,
+
+            understanding,
+
+            caring,
+
+            and simply being you.
+
+        </p>
+
+        <blockquote class="loveQuote">
+
+            "If life gave me
+            one more chance
+            to meet someone special...
+
+            I'd still choose you."
+
+        </blockquote>
+
+        <h3 class="highlight">
+
+            Will you forgive me?
+
+            🥺❤️
+
+        </h3>
+
+        <button id="secretBtn">
+
+            One Last Click
+
+            ❤️
+
+        </button>
+
+    </div>
 
 </section>
+
+<!--=========================================================
+                        SECRET
+==========================================================-->
 
 <section id="secretPage" class="page">
 
-<div class="glass">
+    <div class="secretGlow"></div>
 
-<h2>🎁 Secret</h2>
+    <div class="glass secretCard"
+         data-aos="zoom-in"
+         data-aos-duration="1500">
 
-<p>
+        <span class="sectionBadge">
 
-If you found this...
+            🎁 Secret Found 🎁
 
-then you really explored every corner of my little world.
+        </span>
 
-</p>
+        <h2>
 
-<h1>
-Forever Yours ❤️
-</h1>
+            You Found My Secret...
 
-<p>
+        </h2>
 
-— Rhushi
+        <p>
 
-</p>
+            If you're reading this...
 
-</div>
+        </p>
+
+        <p>
+
+            It means
+
+            you stayed
+
+            until the very end.
+
+        </p>
+
+        <p>
+
+            Thank you.
+
+        </p>
+
+        <p>
+
+            Not just for reading this website.
+
+        </p>
+
+        <p>
+
+            But for being
+
+            a beautiful part
+
+            of my life.
+
+        </p>
+
+        <blockquote class="loveQuote">
+
+            "Some people
+            enter our lives
+            and quietly change
+            everything."
+
+        </blockquote>
+
+        <h1 class="highlight">
+
+            I'd Still Choose You.
+
+        </h1>
+
+        <h2>
+
+            Every.
+
+            Single.
+
+            Time.
+
+            ❤️
+
+        </h2>
+
+        <div class="signature">
+
+            <p>
+
+                Thank you
+
+                for every smile,
+
+                every laugh,
+
+                every conversation,
+
+                every memory,
+
+                and every moment.
+
+            </p>
+
+            <p>
+
+                I know
+
+                I'm not perfect.
+
+            </p>
+
+            <p>
+
+                But I'll keep trying,
+
+                every single day,
+
+                to become
+
+                someone
+
+                who deserves you.
+
+            </p>
+
+            <h2>
+
+                Forever Yours ❤️
+
+            </h2>
+
+            <h3>
+
+                — Rhushi Hebbar
+
+            </h3>
+
+        </div>
+
+        <div class="finalHeart">
+
+            ❤️
+
+        </div>
+
+    </div>
 
 </section>
+
+<!--=========================================================
+                JAVASCRIPT LIBRARIES
+==========================================================-->
 
 <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 
